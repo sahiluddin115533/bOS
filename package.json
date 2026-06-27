@@ -1,0 +1,25 @@
+{
+  "name": "zirodea-bos",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.1.0"
+  },
+  "dependencies": {
+    "@shopify/polaris": "^13.9.5",
+    "chart.js": "^4.5.1",
+    "firebase": "^12.15.0",
+    "lucide-react": "^1.21.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-router-dom": "^7.18.0",
+    "uuid": "^14.0.1",
+    "zustand": "^5.0.14"
+  }
+}
